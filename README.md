@@ -32,7 +32,8 @@ Data Analyst | Turning data into actionable insights
 
 ## Connect With Me
 
-* LinkedIn: [Your LinkedIn Link]
+* LinkedIn: https://www.linkedin.com/in/chauhanrovin/
+* Kaggle: https://www.kaggle.com/chauhanrovin
 * Email: rovinchauhan.97@gmail.com
 
 ---
